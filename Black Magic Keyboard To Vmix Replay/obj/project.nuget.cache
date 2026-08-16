@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "g7oWknwC5nY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tj\\Desktop\\Black Magic Keyboard To Vmix Replay\\Black Magic Keyboard To Vmix Replay\\Black Magic Keyboard To Vmix Replay.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tj\\.nuget\\packages\\hidsharp\\2.6.4\\hidsharp.2.6.4.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,19 @@
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\bin\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.exe
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\bin\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.deps.json
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\bin\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.runtimeconfig.json
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\bin\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.dll
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\bin\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.pdb
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\bin\Release\net9.0-windows\HidSharp.dll
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.csproj.AssemblyReference.cache
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black_Magic_Keyboard_To_Vmix_Replay.Form1.resources
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.csproj.GenerateResource.cache
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.AssemblyInfoInputs.cache
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.AssemblyInfo.cs
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.csproj.CoreCompileInputs.cache
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Ma.0A750C05.Up2Date
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.dll
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\refint\Black Magic Keyboard To Vmix Replay.dll
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.pdb
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\Black Magic Keyboard To Vmix Replay.genruntimeconfig.cache
+C:\Users\tj\Desktop\Black Magic Keyboard To Vmix Replay\Black Magic Keyboard To Vmix Replay\obj\Release\net9.0-windows\ref\Black Magic Keyboard To Vmix Replay.dll
